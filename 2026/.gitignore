@@ -1,3 +1,8 @@
 /.devenv/
 /target/
 .jank-repl-history
+
+/resources/input*.txt
+/_build/
+/deps/
+/erl_crash.dump

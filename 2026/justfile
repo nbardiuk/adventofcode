@@ -1,5 +1,10 @@
-test:
+test: test-jank test-elixir
+
+test-jank:
     lein test
+
+test-elixir:
+    mix test
 
 repl:
     lein repl

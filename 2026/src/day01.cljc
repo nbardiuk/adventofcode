@@ -5,7 +5,7 @@
   [input]
   (->> input
        str/split-lines
-       (mapv read-string)))
+       (mapv parse-long)))
 
 (defn solution
   [input compare]

@@ -6,5 +6,6 @@
     pkgs.leiningen
     pkgs.just
   ];
+  languages.elixir.enable = true;
   cachix.pull = [ "jank-lang" ];
 }
