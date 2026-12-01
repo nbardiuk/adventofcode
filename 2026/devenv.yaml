@@ -1,0 +1,3 @@
+inputs:
+  jank:
+    url: "git+https://github.com/jank-lang/jank.git?rev=15a4be957ebe655fd2ef1b9cc1c8221798c94fdd&submodules=1"

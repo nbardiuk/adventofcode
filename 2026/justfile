@@ -1,0 +1,5 @@
+test:
+    lein test
+
+repl:
+    lein repl
